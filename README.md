@@ -33,6 +33,19 @@
 3. **[补退选与转专业学生选课通知](https://jwc.scu.edu.cn/info/1069/10815.htm)** · 2026–27 秋季历史样本。特别读平转后补低年级必修、余量不足时如何联系学院。排课表时给补修预留时段，勿沿用旧日期。
 4. **[智能机器人技术与应用微专业](https://jwc.scu.edu.cn/info/1140/10522.htm)** · 2026 简章。把建模、控制、数据分析和实践放在同一培养方案里。先核对微积分要求和两年学习负担，再从[微专业栏目](https://jwc.scu.edu.cn/xxgk/wzy.htm)找新通知。适合想试试软硬件结合的同学。
 
+### 校园日常小工具（组织仓库补查）
+
+这些项目从[社区完整仓库列表](https://github.com/orgs/The-Brotherhood-of-SCU/repositories)补查，按实际用途收录；仅核对公开说明，未运行或测试账号权限。
+
+| 资源 | 适用场景 | 注意 |
+|---|---|---|
+| ★ [SearchForPE](https://github.com/The-Brotherhood-of-SCU/SearchForPE) | 创高体育理论复习；Windows 离线题库检索，项目自述收录约 6100 题 | 题库年份、准确性与授权待核；仅用于考前练习，考试遵守规则 |
+| [SCU-2ndClass-AutoScraper](https://github.com/The-Brotherhood-of-SCU/SCU-2ndClass-AutoScraper) | 整理未来若干天内的第二课堂活动，按日期寻找可参加的活动 | 需要本人授权；不分享登录凭据，实际活动以校方为准 |
+| ★ [SCU-Course-Capacity-Query-Tool](https://github.com/The-Brotherhood-of-SCU/SCU-Course-Capacity-Query-Tool) | 按课程或教师查询余量、课序号和安排，仅查询 | 兼容性与数据时效需实测 |
+| ★ [SCU-CLI](https://github.com/The-Brotherhood-of-SCU/SCU-CLI) | 把教务、体测、二课等校园信息以 JSON 提供给脚本与 Agent | 优先只读；写入和提交须本人授权，遵守校务规则 |
+| [思政复习资料](https://github.com/The-Brotherhood-of-SCU/Morality-Review-Material) · [改革开放专题资料](https://github.com/The-Brotherhood-of-SCU/Reform-and-Opening-Material) | 按章节查阅前人整理的资料，另有 GitHub Pages 网页 | 不代表当前考试范围，具体课程、年份及许可待核 |
+| [Material_Server](https://github.com/The-Brotherhood-of-SCU/Material_Server) | 学习资料库后端设计案例：课程号、文件索引、评价与存储 | 不代表当前有可用公共服务；先审查权限、隐私和授权 |
+
 ### 校园项目
 
 | 资源 | 值得看的细节 | 最近提交 · 许可 |
@@ -75,7 +88,7 @@
 
 - **★ [iCalClassIsland](https://github.com/wjj-8283/iCalClassIsland)** · 2026-09 · GPL-3.0。把 ICS 日历放进 ClassIsland，主组件显示当天非全天事件，区分结束、当前和未来，并可切换剩余时间与倒计时。[日历服务](https://github.com/wjj-8283/iCalClassIsland/blob/main/Services/IcalService.cs)适合研究跨日缓存。需要宿主应用。
 - **[Planner](https://github.com/JMK712/Planner)** · 2025-07 · 许可待核。Python / PyQt5 本地排程小工具。[调度函数](https://github.com/JMK712/Planner/blob/master/scheduler.py)展开重复任务、打乱顺序，再结合可用时段和休息设置生成计划。可以给它加一组固定输入，观察两次结果为何不同，再试着实现优先级。
-- **[SearchForPE](https://github.com/The-Brotherhood-of-SCU/SearchForPE)** · 2026-10 · 许可待核。Windows 离线体育理论检索工具。最值得读的是 README 对交互改版的说明，取消分页与连续滚动并存的设计，只排版屏幕内条目。可用来审视长生词列表。题目时效与授权未核，仅作界面案例。
+- **体育理论工具的界面设计**：上文 SearchForPE 采用单一连续滚动模型，适合参考长生词列表的排版与检索交互。
 
 <a id="agent"></a>
 ## Agent、MCP 与开发工具
